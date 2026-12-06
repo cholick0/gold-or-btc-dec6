@@ -10,13 +10,13 @@ const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 const OUTPUT_PATH = join(OUTPUT_DIR, "entry.txt");
 const MAX_CHARACTERS = 140;
 
-// The pick is Bitcoin, on supply elasticity: its issuance is fixed by
-// schedule and cannot expand when price rises, while gold's supply
-// answers price through mining and recycling. The line faces Bitcoin's
-// main risk head-on — volatility — and prices it as a toll on the way
-// rather than the verdict on a one-year hold.
+// The pick is Bitcoin, on supply elasticity: its issuance runs under
+// 1% a year on a fixed schedule and cannot expand when price rises,
+// while gold's supply answers price through mining and recycling. The
+// line faces Bitcoin's main risk head-on — volatility — and prices it
+// as a toll on the way rather than the verdict on a one-year hold.
 const LINE =
-  "Bitcoin stores value better in a year because its supply cannot answer price — gold miners can; the volatility is the toll, not the verdict.";
+  "Bitcoin stores value better in a year: issuance under 1% can't answer price like gold mining can; volatility is the toll, not the verdict.";
 
 function validateLine(line: string): void {
   if (line.includes("\n") || line.includes("\r")) {

@@ -12,13 +12,13 @@ read it.
 
 ## The line
 
-> Bitcoin stores value better in a year because its supply cannot answer price — gold miners can; the volatility is the toll, not the verdict.
+> Bitcoin stores value better in a year: issuance under 1% can't answer price like gold mining can; volatility is the toll, not the verdict.
 
-The pick is Bitcoin, on supply elasticity: its issuance is fixed by
-schedule and cannot expand when price rises, while gold's supply
-answers price through mining and recycling. The line faces Bitcoin's
-main risk head-on — volatility — and prices it as a toll on the way
-rather than the verdict on a one-year hold.
+The pick is Bitcoin, on supply elasticity: its issuance runs under 1%
+a year on a fixed schedule and cannot expand when price rises, while
+gold's supply answers price through mining and recycling. The line
+faces Bitcoin's main risk head-on — volatility — and prices it as a
+toll on the way rather than the verdict on a one-year hold.
 
 ## Run
 
